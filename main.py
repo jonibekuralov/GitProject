@@ -18,3 +18,7 @@ if __name__ == '__main__':
 print("Hello WORLD")
 print("Hello WORLD")
 print("Hello WORLD")
+
+
+def print_hi(name):
+    print(f'Hi, {name}')
